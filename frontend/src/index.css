@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: rgba(22, 56, 44, 0.12);
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+/* Custom Arch Curves matching the uploaded screenshot */
+.arch-window {
+  border-radius: 140px 140px 20px 20px;
+}
+
+.arch-card-top {
+  border-radius: 110px 110px 16px 16px;
+}
+
+.arch-full-pill {
+  border-radius: 9999px;
+}
+
+/* Glass & Emerald Glow */
+.emerald-glass {
+  background: rgba(17, 49, 35, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 25px rgba(216, 177, 85, 0.35);
+}
+
+/* Persian Number Styling */
+.persian-num {
+  font-feature-settings: "ss01";
+}

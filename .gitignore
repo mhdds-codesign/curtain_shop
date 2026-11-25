@@ -1,0 +1,53 @@
+# ===== Python / Virtualenv =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# ===== Node / Frontend =====
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== PHP / Laravel =====
+backend/vendor/
+backend/bootstrap/cache/*
+!backend/bootstrap/cache/.gitkeep
+backend/storage/logs/*
+!backend/storage/logs/.gitkeep
+backend/storage/framework/cache/data/*
+!backend/storage/framework/cache/data/.gitkeep
+backend/storage/framework/sessions/*
+!backend/storage/framework/sessions/.gitkeep
+backend/storage/framework/views/*
+!backend/storage/framework/views/.gitkeep
+
+# ===== Databases (Runtime) =====
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# ===== Environment & Secrets =====
+.env
+.env.*
+backend/.env
+backend/.env.*
+!.env.example
+!backend/.env.example
+
+# ===== Logs & Temporary Scripts =====
+*.log
+test-render.js
+
+# ===== IDE & OS =====
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
