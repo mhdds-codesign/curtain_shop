@@ -1,0 +1,23 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Route API and health check endpoints to Laravel
+    RewriteCond %{REQUEST_URI} ^/(api|up)(/|$) [NC]
+    RewriteRule ^ index.php [L]
+
+    # Serve existing static files or directories directly
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Fallback all other routes to React SPA index.html
+    RewriteRule ^ index.html [L]
+</IfModule>
